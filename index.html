@@ -216,6 +216,17 @@ img{max-width:100%}
  #jornada .grid2 .btn{flex:1;padding:0 12px;min-height:46px;font-size:15px}
  #jornada .grid2 div[style*="flex-wrap"]{flex-wrap:nowrap!important;margin-top:2px!important}
  .swipe-tip{display:block!important}
+ /* curiosidades: 2 por linha, cartões menores */
+ #curios{grid-template-columns:1fr 1fr!important;gap:10px!important}
+ #curios .flipcard{min-height:150px;padding:14px;border-radius:18px;gap:10px}
+ #curios .flipcard>span:first-child{gap:8px!important}
+ #curios .flip-front .serif[style*="font-size:52px"]{font-size:30px!important}
+ #curios .flip-front .serif[style*="font-size:34px"]{font-size:21px!important}
+ #curios .flip-front .serif[style*="font-size:22px"]{font-size:15px!important}
+ #curios .flipcard>span:last-child{font-size:12px!important}
+ #curios .flip-back>span:first-child{font-size:12.5px!important;line-height:1.45!important}
+ #curios .flipcard:hover{transform:none}
+ #curiosidades{padding-top:64px!important;padding-bottom:64px!important}
  /* tabela lado a lado */
  #cmp{min-width:0!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
  #cmp .cmp-blank{display:none}
