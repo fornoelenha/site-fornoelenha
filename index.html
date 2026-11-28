@@ -137,22 +137,110 @@ img{max-width:100%}
 .hidden{display:none!important}
 @media (max-width:1000px){.hero-art{height:420px!important}.hero-art .j-side{height:240px!important}.hero-art .j-main{height:310px!important}.quiz-lenha{display:none}}
 @media (max-width:600px){.gallery{grid-template-columns:1fr 1fr;gap:10px}.gallery span{font-size:12px!important;padding:6px 10px!important;left:8px!important;bottom:8px!important}.price-tag{top:0!important}}
+
+/* ===== Celular: menu, carrosséis e cards menores ===== */
+.menu-btn{display:none;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 16px;border-radius:999px;border:2px solid #2B1A0E;background:transparent;color:#2B1A0E;font:600 15px 'Lexend',sans-serif;cursor:pointer}
+.menu-btn .x{display:none}header.open .menu-btn .x{display:block}header.open .menu-btn .ham{display:none}
+.rail-dots{display:none}
+@media (max-width:1000px){
+ header nav.wrap{padding:8px 16px!important;gap:10px!important;flex-wrap:wrap!important}
+ header nav.wrap>a:first-child img{height:52px!important}
+ .nav-right{display:flex;gap:8px;align-items:center;margin-left:auto}
+ .menu-btn{display:inline-flex}
+ .navlinks{display:none!important}
+ header.open .navlinks{display:grid!important;grid-template-columns:1fr 1fr;gap:6px;width:100%;order:3;overflow:visible;white-space:normal;padding:4px 0 12px}
+ header.open .navlink{background:rgba(255,255,255,.55);text-align:center;padding:12px 8px!important;font-size:15px!important;border-radius:14px}
+ .sec{scroll-margin-top:76px}
+}
+@media (max-width:760px){
+ .rail{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;margin:0 -24px;padding:4px 24px 14px;scroll-padding:0 24px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+ .rail::-webkit-scrollbar{display:none}
+ .rail>*{flex:0 0 78%;min-width:0;scroll-snap-align:start}
+ .rail>*:only-child{flex-basis:100%}
+ #recipes.rail{align-items:flex-start!important}
+ .rail-dots{display:flex;justify-content:center;gap:7px;margin-top:-18px}
+ .rail-dots span{width:8px;height:8px;border-radius:50%;background:#E3CFA8;transition:all .2s}
+ .rail-dots span.on{width:22px;border-radius:4px;background:#D3262E}
+ #jornada .rail-dots{display:none}
+ /* méis */
+ #products>article{border-radius:22px!important}
+ #products>article>div:first-child{height:200px!important}
+ #products>article>div:first-child>span{top:12px!important;left:12px!important;font-size:11px!important;padding:5px 10px!important}
+ #products img.swap{height:auto!important;max-height:170px}
+ #products>article>div:nth-child(2){padding:16px!important;gap:12px!important}
+ #products h3{font-size:22px!important}
+ #products p{font-size:14px!important;line-height:1.5!important}
+ #products p[style*="min-height"]{min-height:0!important;padding:10px 12px!important}
+ #products .tab{min-height:38px;padding:0 12px;font-size:13px}
+ #products .pill{min-height:40px;padding:0 6px;font-size:13px}
+ #products .serif[style*="font-size:30px"]{font-size:24px!important}
+ #products .btn{min-height:44px;padding:0 16px;font-size:15px}
+ /* receitas */
+ #recipes>article>div:first-child{height:140px!important;padding:12px!important}
+ #recipes>article>div:first-child>img[aria-hidden]{height:130px!important;bottom:-18px!important}
+ #recipes>article>div:nth-child(2){padding:16px!important;gap:10px!important}
+ #recipes h3{font-size:19px!important}
+ #recipes .btn{min-height:42px;padding:0 16px;font-size:14px}
+ #filters{gap:8px!important}#filters .tab{min-height:38px;padding:0 12px;font-size:13px}
+ /* chef lenha ao lado do título */
+ .rc-head{display:grid!important;grid-template-columns:auto 1fr;column-gap:14px!important;row-gap:8px!important;align-items:end!important}
+ .rc-txt{display:contents!important}
+ .rc-chef{grid-row:1/4;align-self:end}
+ .rc-chef .jar2{height:130px!important}
+ .rc-chef .bee{width:34px!important;right:-12px!important;top:-4px!important}
+ .rc-txt>*{grid-column:2}
+ .rc-txt>span:first-child{font-size:13px!important;padding:6px 11px!important}
+ .rc-txt .h2{font-size:28px}
+ .rc-txt>p{grid-column:1/-1;font-size:16px!important}
+ /* avaliações */
+ #reviews>article{padding:18px!important;gap:10px!important}
+ #reviews>div{padding:20px!important;gap:14px!important}#reviews>div img{width:70px!important}
+ #rev-box .btn-line{flex:1;min-height:44px;padding:0 10px;font-size:14px}
+ #rev-box>div>div[style*="flex-wrap"]{flex-wrap:nowrap!important}
+ /* blog */
+ .blog-grid .in{padding:14px!important;gap:6px!important}
+ .blog-grid h3{font-size:18px}
+ .blog-grid p{font-size:14px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+ /* passo a passo */
+ #jornada{padding:64px 20px!important}
+ #jornada>div{gap:22px!important}
+ #steps{overflow:visible!important;gap:2px!important;justify-content:space-between}
+ .stepbtn{min-width:0;flex:1;padding:2px;gap:6px;font-size:11px;line-height:1.15;text-align:center}
+ .stepbtn .ring{width:42px;height:42px}
+ .stepbtn .ring span{font-size:18px!important}
+ #step-segs{display:none!important}
+ #jornada .grid2{gap:18px}
+ #step-art{order:-1;aspect-ratio:16/10!important;border-radius:20px!important;touch-action:pan-y}
+ #step-title{font-size:26px!important}
+ #step-text{font-size:16px!important;line-height:1.6!important}
+ #jornada .grid2 .btn{flex:1;padding:0 12px;min-height:46px;font-size:15px}
+ #jornada .grid2 div[style*="flex-wrap"]{flex-wrap:nowrap!important;margin-top:2px!important}
+ .swipe-tip{display:block!important}
+ /* tabela lado a lado */
+ #cmp{min-width:0!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ #cmp .cmp-blank{display:none}
+ #cmp .cmp-h{padding:14px 10px!important}#cmp .cmp-h span{font-size:15px!important;line-height:1.15;display:block}
+ #cmp .cmp-k{grid-column:1/-1;padding:14px 12px 4px!important;font-size:12px!important;background:#FFFBF1}
+ #cmp .cmp-v{border-top:0!important;padding:4px 10px 14px!important;font-size:13px!important;line-height:1.45!important;background:#FFFBF1}
+ #cmp .cmp-k:nth-child(8n+5),#cmp .cmp-v:nth-child(8n+6),#cmp .cmp-v:nth-child(8n+7),#cmp .cmp-v:nth-child(8n+8){background:#fff}
+}
 </style>
 </head>
 <body>
 <div style="width:100%;min-height:100vh;background:#FFF8EA;position:relative;overflow-x:clip">
 
-<header style="position:sticky;top:0;z-index:40;background:rgba(255,198,26,.97);backdrop-filter:blur(10px);border-bottom:3px solid #D3262E">
+<header id="site-header" style="position:sticky;top:0;z-index:40;background:rgba(255,198,26,.97);backdrop-filter:blur(10px);border-bottom:3px solid #D3262E">
 <nav class="wrap" style="padding:10px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap" aria-label="Principal">
 <a href="#topo" aria-label="Forno &amp; Lenha Alimentos, início" style="display:flex;align-items:center"><img src="img/logo.png?v=3" alt="Forno &amp; Lenha Alimentos" style="height:68px;width:auto;display:block;filter:drop-shadow(0 3px 6px rgba(120,40,10,.25))"></a>
-<div class="navlinks">
+<div class="navlinks" id="navlinks">
 <a class="navlink" href="#loja">Nossos méis</a><a class="navlink" href="#quiz">Qual é o seu?</a><a class="navlink" href="#jornada">Da flor ao pote</a><a class="navlink" href="#receitas">Receitas</a><a class="navlink" href="#curiosidades">Curiosidades</a><a class="navlink" href="blog/">Blog</a>
 </div>
+<div class="nav-right"><button class="menu-btn" data-action="menu" aria-expanded="false" aria-controls="navlinks"><svg class="ham" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Menu</button>
 <button class="btn btn-red" data-action="open-cart" aria-label="Abrir carrinho" style="min-height:46px;padding:0 18px">
 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
 <span>Carrinho</span>
 <span class="cart-count" style="background:#FFC61A;color:#2B1A0E;border-radius:999px;min-width:24px;height:24px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;padding:0 7px;font-weight:700">0</span>
-</button>
+</button></div>
 </nav>
 </header>
 
@@ -215,7 +303,7 @@ img{max-width:100%}
 <div style="display:flex;flex-direction:column;gap:14px;max-width:660px"><span class="eyebrow">Nossos méis</span><h2 class="h2">Escolha o mel. <em>Escolha o tamanho.</em></h2></div>
 <p style="margin:0;max-width:400px;color:#6B4A2E;font-size:17px;line-height:1.55">Toque no tamanho para ver a embalagem e o preço. Nas abas, descubra o sabor e o que combina.</p>
 </div>
-<div class="grid3" id="products"></div>
+<div class="grid3 rail" id="products"></div>
 <div style="display:flex;align-items:center;gap:22px;background:#FFC61A;border-radius:26px;padding:18px 26px 18px 18px;flex-wrap:wrap;border:3px solid #D3262E">
 <img class="jar1" src="img/lenha-hd.png?v=3" alt="Lenha, o mascote da Forno &amp; Lenha" style="height:190px;width:auto;margin:-40px 0 -10px 6px;filter:drop-shadow(0 10px 14px rgba(120,30,0,.3))">
 <div style="display:flex;flex-direction:column;gap:6px;flex:1;min-width:240px"><span class="serif" style="font-size:24px;font-weight:900;color:#A81C22">Dica do Lenha</span><span style="font-size:16px;line-height:1.55">Ficou na dúvida? Leva o trio em bisnaga de 250g e faz uma degustação em casa: começa pelo Orgânico, passa pelo Silvestre e termina no Melato. A diferença aparece na primeira colherada.</span></div>
@@ -231,7 +319,7 @@ img{max-width:100%}
 <div style="display:flex;flex-direction:column;gap:12px;position:relative"><span class="eyebrow">Quem provou, conta</span><h2 class="h2">O que dizem <em>na mesa</em> dos clientes</h2><img class="bee" src="img/abelha-lenha.webp?v=3" alt="" aria-hidden="true" style="position:absolute;pointer-events:none;z-index:3;top:-24px;left:250px;width:58px;height:auto"></div>
 <span id="rev-summary" style="color:#6B4A2E;font-size:16px"></span>
 </div>
-<div class="grid3" id="reviews"></div>
+<div class="grid3 rail" id="reviews"></div>
 <div id="rev-box" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:28px;background:#fff;border-radius:28px;padding:30px;box-shadow:0 1px 0 #EAD9B8,0 10px 30px rgba(60,36,12,.07)">
 <div style="display:flex;flex-direction:column;gap:12px">
 <span class="eyebrow">Sua vez</span>
@@ -287,7 +375,7 @@ img{max-width:100%}
 <button class="btn btn-yellow" data-action="next-step"><span id="next-label">Próxima etapa</span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
 </div>
 </div>
-<div id="step-art" style="aspect-ratio:4/3;border-radius:28px;background:radial-gradient(circle at 50% 45%,#FFD447 0%,#F2A900 75%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden"></div>
+<div id="step-art" title="Arraste para o lado para trocar de etapa" style="aspect-ratio:4/3;border-radius:28px;background:radial-gradient(circle at 50% 45%,#FFD447 0%,#F2A900 75%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden"></div>
 </div>
 </div>
 </section>
@@ -295,9 +383,9 @@ img{max-width:100%}
 <!-- RECEITAS -->
 <section id="receitas" class="sec" style="padding:110px 24px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:36px">
-<div style="display:flex;align-items:flex-end;gap:28px;flex-wrap:wrap">
-<div style="position:relative;flex-shrink:0"><img class="jar2" src="img/lenha-chef.png?v=3" alt="Chef Lenha, o mascote de chapéu de cozinheiro" style="height:270px;width:auto;filter:drop-shadow(0 16px 20px rgba(90,40,0,.25))"><img class="bee" src="img/abelha-lenha.webp?v=3" alt="" aria-hidden="true" style="position:absolute;pointer-events:none;z-index:3;top:-10px;right:-50px;width:62px;height:auto"></div>
-<div style="display:flex;flex-direction:column;gap:12px;max-width:720px;flex:1;min-width:280px">
+<div class="rc-head" style="display:flex;align-items:flex-end;gap:28px;flex-wrap:wrap">
+<div class="rc-chef" style="position:relative;flex-shrink:0"><img class="jar2" src="img/lenha-chef.png?v=3" alt="Chef Lenha, o mascote de chapéu de cozinheiro" style="height:270px;width:auto;filter:drop-shadow(0 16px 20px rgba(90,40,0,.25))"><img class="bee" src="img/abelha-lenha.webp?v=3" alt="" aria-hidden="true" style="position:absolute;pointer-events:none;z-index:3;top:-10px;right:-50px;width:62px;height:auto"></div>
+<div class="rc-txt" style="display:flex;flex-direction:column;gap:12px;max-width:720px;flex:1;min-width:280px">
 <span style="display:inline-flex;align-self:flex-start;padding:8px 14px;border-radius:16px 16px 16px 4px;background:#FFC61A;font-weight:600;font-size:15px">Chef Lenha recomenda</span>
 <span class="eyebrow">Na cozinha</span>
 <h2 class="h2">Receitas para <em>lamber</em> a colher</h2>
@@ -305,7 +393,7 @@ img{max-width:100%}
 </div>
 </div>
 <div id="filters" style="display:flex;gap:10px;flex-wrap:wrap"></div>
-<div class="grid3" id="recipes" style="align-items:start"></div>
+<div class="grid3 rail" id="recipes" style="align-items:start"></div>
 </div>
 </section>
 
@@ -370,7 +458,7 @@ img{max-width:100%}
 <section id="blog" class="sec" style="padding:30px 24px 70px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:28px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px"><div style="display:flex;flex-direction:column;gap:12px"><span class="eyebrow">Do blog</span><h2 class="h2">Leia antes de <em>adoçar</em></h2></div><a class="btn btn-line" href="blog/">Ver todos os posts</a></div>
-<!--BLOG-START--><div class="blog-grid"><a class="card" href="blog/mel-silvestre-o-que-significa/"><img src="img/jornada-abelha.jpg" alt="" loading="lazy"><div class="in"><span class="tag">Guia do mel</span><h3>Mel silvestre: o que significa &quot;silvestre&quot; no rótulo do mel</h3><p>Mel silvestre é o mel feito do néctar de várias flores. Entenda o que a palavra quer dizer no rótulo, o que diz a norma brasileira e como é o sabor.</p><span class="meta">28 de novembro de 2026 · 4 min de leitura</span></div></a><a class="card" href="blog/melato-da-bracatinga-o-que-e/"><img src="img/jornada-florada.jpg" alt="" loading="lazy"><div class="in"><span class="tag">Guia do mel</span><h3>Melato da bracatinga: o que é e por que esse mel é tão escuro</h3><p>O melato da bracatinga não vem das flores. Entenda como ele nasce na serra catarinense, por que é escuro e só aparece de dois em dois anos.</p><span class="meta">27 de novembro de 2026 · 3 min de leitura</span></div></a><a class="card" href="blog/mel-cristalizado-o-que-e/"><img src="img/cena-pote500.jpg" alt="" loading="lazy"><div class="in"><span class="tag">Curiosidades</span><h3>Mel cristalizado estragou? Entenda por que acontece e como deixar líquido de novo</h3><p>Mel que fica durinho e esbranquiçado não estragou. Veja por que o mel cristaliza, o que isso diz sobre ele e como voltar à textura líquida sem perder sabor.</p><span class="meta">27 de novembro de 2026 · 2 min de leitura</span></div></a></div><!--BLOG-END-->
+<!--BLOG-START--><div class="blog-grid rail"><a class="card" href="blog/mel-silvestre-o-que-significa/"><img src="img/jornada-abelha.jpg" alt="" loading="lazy"><div class="in"><span class="tag">Guia do mel</span><h3>Mel silvestre: o que significa &quot;silvestre&quot; no rótulo do mel</h3><p>Mel silvestre é o mel feito do néctar de várias flores. Entenda o que a palavra quer dizer no rótulo, o que diz a norma brasileira e como é o sabor.</p><span class="meta">28 de novembro de 2026 · 4 min de leitura</span></div></a><a class="card" href="blog/melato-da-bracatinga-o-que-e/"><img src="img/jornada-florada.jpg" alt="" loading="lazy"><div class="in"><span class="tag">Guia do mel</span><h3>Melato da bracatinga: o que é e por que esse mel é tão escuro</h3><p>O melato da bracatinga não vem das flores. Entenda como ele nasce na serra catarinense, por que é escuro e só aparece de dois em dois anos.</p><span class="meta">27 de novembro de 2026 · 3 min de leitura</span></div></a><a class="card" href="blog/mel-cristalizado-o-que-e/"><img src="img/cena-pote500.jpg" alt="" loading="lazy"><div class="in"><span class="tag">Curiosidades</span><h3>Mel cristalizado estragou? Entenda por que acontece e como deixar líquido de novo</h3><p>Mel que fica durinho e esbranquiçado não estragou. Veja por que o mel cristaliza, o que isso diz sobre ele e como voltar à textura líquida sem perder sabor.</p><span class="meta">27 de novembro de 2026 · 2 min de leitura</span></div></a></div><!--BLOG-END-->
 </div>
 </section>
 
@@ -656,8 +744,8 @@ function renderSteps(){
 }
 
 function renderCmp(){
- var h='<div style="padding:20px 22px"></div><div style="padding:20px 22px;border-bottom:4px solid #D3262E"><span class="serif" style="font-size:20px;font-weight:800">Silvestre</span></div><div style="padding:20px 22px;border-bottom:4px solid #3F8A3C"><span class="serif" style="font-size:20px;font-weight:800">Silvestre Orgânico</span></div><div style="padding:20px 22px;border-bottom:4px solid #C8961E"><span class="serif" style="font-size:20px;font-weight:800">Melato da Bracatinga</span></div>';
- CMP.forEach(function(r){var c='padding:18px 22px;border-top:1px solid #F1E3C6;font-size:15px;line-height:1.5';h+='<div style="'+c+';font-weight:700;font-size:13px;color:#A81C22;text-transform:uppercase;letter-spacing:.06em">'+r.k+'</div><div style="'+c+'">'+r.a+'</div><div style="'+c+'">'+r.b+'</div><div style="'+c+'">'+r.c+'</div>';});
+ var h='<div class="cmp-blank" style="padding:20px 22px"></div><div class="cmp-h" style="padding:20px 22px;border-bottom:4px solid #D3262E"><span class="serif" style="font-size:20px;font-weight:800">Silvestre</span></div><div class="cmp-h" style="padding:20px 22px;border-bottom:4px solid #3F8A3C"><span class="serif" style="font-size:20px;font-weight:800">Silvestre Orgânico</span></div><div class="cmp-h" style="padding:20px 22px;border-bottom:4px solid #C8961E"><span class="serif" style="font-size:20px;font-weight:800">Melato da Bracatinga</span></div>';
+ CMP.forEach(function(r){var c='padding:18px 22px;border-top:1px solid #F1E3C6;font-size:15px;line-height:1.5';h+='<div class="cmp-k" style="'+c+';font-weight:700;font-size:13px;color:#A81C22;text-transform:uppercase;letter-spacing:.06em">'+r.k+'</div><div class="cmp-v" style="'+c+'">'+r.a+'</div><div class="cmp-v" style="'+c+'">'+r.b+'</div><div class="cmp-v" style="'+c+'">'+r.c+'</div>';});
  document.getElementById('cmp').innerHTML=h;
 }
 
@@ -782,8 +870,26 @@ function amazonUrl(){var i=0,parts=[],missing=0;Object.keys(S.cart).forEach(func
 function add(pid,sid){var k=pid+'|'+sid;if(!canAdd(k,1))return;S.cart[k]=(S.cart[k]||0)+1;renderCart();var pp=prod(pid);renderProducts(pid,pp&&pp.imgs[sid]);toast(prod(pid).name+' '+sizeName(sid).toLowerCase()+' no carrinho');}
 function openCart(o){document.getElementById('cart').classList.toggle('hidden',!o);document.getElementById('toast').classList.add('hidden');document.body.style.overflow=o?'hidden':'';}
 
+
+/* celular: fecha menu ao tocar num link */
+document.getElementById('navlinks').addEventListener('click',function(e){if(e.target.closest('a')){var hd=document.getElementById('site-header');hd.classList.remove('open');var b=hd.querySelector('.menu-btn');if(b)b.setAttribute('aria-expanded','false');}});
+/* celular: bolinhas dos carrosséis */
+function railDots(box){if(!box)return;var d=document.createElement('div');d.className='rail-dots';d.setAttribute('aria-hidden','true');box.parentNode.insertBefore(d,box.nextSibling);
+ function cards(){return Array.prototype.filter.call(box.children,function(c){return c.offsetParent!==null;});}
+ function idx(){var cs=cards();if(!cs.length)return 0;var w=cs[0].getBoundingClientRect().width+14;return Math.min(cs.length-1,Math.round(box.scrollLeft/w));}
+ function build(){var n=cards().length;d.style.visibility=n>1?'':'hidden';var h='';for(var i=0;i<n;i++)h+='<span></span>';d.innerHTML=h;paint();}
+ function paint(){var i=idx();Array.prototype.forEach.call(d.children,function(s,j){s.className=j===i?'on':'';});}
+ box.addEventListener('scroll',function(){requestAnimationFrame(paint);},{passive:true});
+ new MutationObserver(build).observe(box,{childList:true});build();}
+['products','reviews','recipes'].forEach(function(id){railDots(document.getElementById(id));});
+railDots(document.querySelector('#blog .blog-grid'));
+/* celular: arrastar a foto do passo a passo troca de etapa */
+(function(){var art=document.getElementById('step-art'),x0=null,y0=null;if(!art)return;
+ art.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY;},{passive:true});
+ art.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)<40||Math.abs(dx)<Math.abs(dy))return;S.step=(S.step+(dx<0?1:-1)+STEPS.length)%STEPS.length;renderSteps();},{passive:true});})();
 document.addEventListener('click',function(e){
  var el=e.target.closest('[data-action]');if(!el)return;var a=el.dataset.action,d=el.dataset;
+ if(a==='menu'){var hd=document.getElementById('site-header'),op=hd.classList.toggle('open');el.setAttribute('aria-expanded',op);return;}
  if(a==='size'){if(S.sel[d.p]===d.s)return;S.sel[d.p]=d.s;renderProducts(d.p);}
  else if(a==='tab'){S.tabs[d.p]=d.t;var pp=prod(d.p);renderProducts(d.p,pp&&pp.imgs[S.sel[d.p]]);}
  else if(a==='add'){add(d.p,d.s);}

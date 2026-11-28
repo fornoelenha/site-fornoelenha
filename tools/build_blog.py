@@ -171,7 +171,10 @@ footer a{color:#FFC61A}
 .wa-float{position:fixed;right:20px;bottom:20px;z-index:55}
 .wa-float span{width:60px;height:60px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 28px rgba(0,0,0,.28)}
 @media (max-width:900px){.grid{grid-template-columns:1fr 1fr}}
-@media (max-width:1000px){header nav{row-gap:0;padding-top:6px;padding-bottom:0}.links{order:3;width:100%;overflow-x:auto;flex-wrap:nowrap;gap:4px;padding:2px 0 6px;scrollbar-width:none}.links::-webkit-scrollbar{display:none}.navlink{padding:7px 12px;font-size:14px;white-space:nowrap}}
+.nav-right{display:flex;gap:8px;align-items:center}
+.menu-btn{display:none;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 16px;border-radius:999px;border:2px solid #2B1A0E;background:transparent;color:#2B1A0E;font:600 15px 'Lexend',sans-serif;cursor:pointer}
+.menu-btn .x{display:none}header.open .menu-btn .x{display:block}header.open .menu-btn .ham{display:none}
+@media (max-width:1000px){header nav{padding:8px 16px;gap:10px}header nav>a:first-child img{height:52px!important}.nav-right{margin-left:auto}.menu-btn{display:inline-flex}.links{display:none}header.open .links{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%;order:3;padding:4px 0 12px}header.open .navlink{background:rgba(255,255,255,.55);text-align:center;padding:12px 8px;border-radius:14px}header.open .navlink.on{background:#D3262E}}
 @media (max-width:620px){.grid{grid-template-columns:1fr}.corpo{font-size:17px}}
 """
 
@@ -203,7 +206,8 @@ def pagina(titulo, descricao, url, corpo, extra_head='', og_img=None, blog_on=Tr
 <header><nav class="wrap" aria-label="Principal">
 <a href="/" aria-label="Forno &amp; Lenha Alimentos, início" style="display:flex;align-items:center"><img src="/img/logo.png?v=3" alt="Forno &amp; Lenha Alimentos" style="height:68px;width:auto;display:block;filter:drop-shadow(0 3px 6px rgba(120,40,10,.25))"></a>
 <div class="links"><a class="navlink" href="/#loja">Nossos méis</a><a class="navlink" href="/#quiz">Qual é o seu?</a><a class="navlink" href="/#jornada">Da flor ao pote</a><a class="navlink" href="/#receitas">Receitas</a><a class="navlink" href="/#curiosidades">Curiosidades</a><a class="navlink{' on' if blog_on else ''}" href="/blog/">Blog</a></div>
-<a class="btn btn-red cartbtn" href="/?carrinho=1" aria-label="Abrir carrinho"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span>Carrinho</span><span class="cc" id="cc">0</span></a>
+<div class="nav-right"><button class="menu-btn" type="button" aria-expanded="false" onclick="var h=this.closest('header'),o=h.classList.toggle('open');this.setAttribute('aria-expanded',o)"><svg class="ham" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="x" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Menu</button>
+<a class="btn btn-red cartbtn" href="/?carrinho=1" aria-label="Abrir carrinho"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span>Carrinho</span><span class="cc" id="cc">0</span></a></div>
 </nav></header>
 <script>try{{var c=JSON.parse(localStorage.getItem('fl_cart')||'{{}}'),n=0;for(var k in c)n+=c[k];document.getElementById('cc').textContent=n;}}catch(e){{}}</script>
 {corpo}
@@ -296,7 +300,7 @@ def atualizar_home(posts):
         print('Aviso: marcadores do blog não encontrados na página inicial.'); return
     if posts:
         cards = ''.join(card(p, prefixo='') for p in posts[:3])
-        bloco = ('<!--BLOG-START--><div class="blog-grid">' + cards.replace('href="/blog/', 'href="blog/') + '</div><!--BLOG-END-->')
+        bloco = ('<!--BLOG-START--><div class="blog-grid rail">' + cards.replace('href="/blog/', 'href="blog/') + '</div><!--BLOG-END-->')
     else:
         bloco = '<!--BLOG-START--><!--BLOG-END-->'
     s = re.sub(r'<!--BLOG-START-->.*?<!--BLOG-END-->', lambda m: bloco, s, flags=re.S)
