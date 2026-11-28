@@ -21,6 +21,7 @@ a{color:#A81C22}a:hover{color:#7E1218}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 .sec{scroll-margin-top:88px}
+#products{scroll-margin-top:100px}
 .serif{font-family:'Fraunces',Georgia,serif}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:'Lexend',sans-serif;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
 .btn:hover{transform:translateY(-2px)}
@@ -238,6 +239,9 @@ img{max-width:100%}
  #topo .hero-seals{order:6;display:grid!important;grid-template-columns:1fr 1fr;gap:8px!important;margin-top:0!important}
  #topo .hero-seals .badge-chip{border-radius:14px;padding:8px 10px;gap:7px;font-size:13px;line-height:1.2;min-height:46px;background:rgba(255,255,255,.7)}
  #topo .hero-seals .badge-chip svg{flex-shrink:0;width:16px;height:16px}
+ /* abelha do 'Tem mel pra todo momento' dentro da tela */
+ #momentos .h2 .bee{right:4px!important;top:-50px!important;width:52px!important}
+ #momentos{padding-top:80px!important}
  /* curiosidades: 2 por linha, cartões menores */
  #curios{grid-template-columns:1fr 1fr!important;gap:10px!important}
  #curios .flipcard{min-height:150px;padding:14px;border-radius:18px;gap:10px}
@@ -315,16 +319,16 @@ img{max-width:100%}
 </section>
 
 <!-- GALERIA -->
-<section style="padding:72px 24px 30px">
+<section id="momentos" style="padding:72px 24px 30px">
 <div class="wrap" style="display:flex;flex-direction:column;gap:28px">
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px">
 <h2 class="h2" style="font-size:clamp(32px,3.8vw,50px);position:relative">Tem mel pra <em>todo momento</em>.<img class="bee" src="img/abelha-lenha.webp?v=3" alt="" aria-hidden="true" style="position:absolute;pointer-events:none;z-index:3;top:-46px;right:-70px;width:64px;height:auto"></h2>
 </div>
 <div class="gallery">
-<a href="#loja" class="photo-card" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-pote1kg.jpg?v=3" alt="Potes de 1kg dos três méis Forno &amp; Lenha com favo de mel e a serra ao fundo" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:18px;bottom:18px;background:#fff;color:#2B1A0E;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px">Pote 1kg</span></a>
-<a href="#loja" class="photo-card" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-pote500.jpg?v=3" alt="Potes de 500g com pão, iogurte e favo" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:14px;bottom:14px;background:#fff;color:#2B1A0E;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px">Pote 500g</span></a>
-<a href="#loja" class="photo-card" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-bis250.jpg?v=3" alt="Bisnagas de 250g na mesa do café" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:14px;bottom:14px;background:#fff;color:#2B1A0E;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px">Bisnaga 250g</span></a>
-<a href="#loja" class="photo-card" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-bis500.jpg?v=3" alt="Bisnagas de 500g com café e favos" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:14px;bottom:14px;background:#fff;color:#2B1A0E;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px">Bisnaga 500g</span></a>
+<a href="#loja" class="photo-card" data-action="gallery-size" data-s="p1kg" aria-label="Ver os méis em Pote 1kg" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-pote1kg.jpg?v=3" alt="Potes de 1kg dos três méis Forno &amp; Lenha com favo de mel e a serra ao fundo" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:18px;bottom:18px;background:#fff;color:#2B1A0E;padding:10px 16px;border-radius:999px;font-weight:600;font-size:15px">Pote 1kg</span></a>
+<a href="#loja" class="photo-card" data-action="gallery-size" data-s="p500" aria-label="Ver os méis em Pote 500g" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-pote500.jpg?v=3" alt="Potes de 500g com pão, iogurte e favo" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:14px;bottom:14px;background:#fff;color:#2B1A0E;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px">Pote 500g</span></a>
+<a href="#loja" class="photo-card" data-action="gallery-size" data-s="b250" aria-label="Ver os méis em Bisnaga 250g" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-bis250.jpg?v=3" alt="Bisnagas de 250g na mesa do café" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:14px;bottom:14px;background:#fff;color:#2B1A0E;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px">Bisnaga 250g</span></a>
+<a href="#loja" class="photo-card" data-action="gallery-size" data-s="b500" aria-label="Ver os méis em Bisnaga 500g" style="position:relative;border-radius:26px;overflow:hidden;display:block"><img class="photo-zoom" src="img/cena-bis500.jpg?v=3" alt="Bisnagas de 500g com café e favos" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block"><span style="position:absolute;left:14px;bottom:14px;background:#fff;color:#2B1A0E;padding:8px 14px;border-radius:999px;font-weight:600;font-size:14px">Bisnaga 500g</span></a>
 </div>
 </div>
 </section>
@@ -923,6 +927,7 @@ railDots(document.querySelector('#blog .blog-grid'));
 document.addEventListener('click',function(e){
  var el=e.target.closest('[data-action]');if(!el)return;var a=el.dataset.action,d=el.dataset;
  if(a==='menu'){var hd=document.getElementById('site-header'),op=hd.classList.toggle('open');el.setAttribute('aria-expanded',op);return;}
+ if(a==='gallery-size'){e.preventDefault();PRODUCTS.forEach(function(p){S.sel[p.id]=d.s;});renderProducts();var pr=document.getElementById('products');if(pr){pr.scrollLeft=0;pr.scrollIntoView({behavior:'smooth',block:'start'});}return;}
  if(a==='size'){if(S.sel[d.p]===d.s)return;S.sel[d.p]=d.s;renderProducts(d.p);}
  else if(a==='tab'){S.tabs[d.p]=d.t;var pp=prod(d.p);renderProducts(d.p,pp&&pp.imgs[S.sel[d.p]]);}
  else if(a==='add'){add(d.p,d.s);}
